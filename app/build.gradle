@@ -8,7 +8,10 @@ android {
     compileSdk 35
 
     defaultConfig {
-        applicationId 'com.konxi.photostory'
+        // 与 Capacitor 版（com.konxi.photostory）故意不同：
+        // 同包名会把 WebView 版整个替换掉，而原生版读不到它的 IndexedDB，用户会以为项目全丢了。
+        // 分开包名后两版可以共存，谁都不动谁的数据。
+        applicationId 'com.konxi.photostory.native'
         minSdk 26
         targetSdk 35
         versionCode 5
