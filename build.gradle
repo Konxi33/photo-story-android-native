@@ -1,0 +1,10 @@
+// 照片故事 · 安卓原生版（Kotlin + Jetpack Compose）
+//
+// 与 web 版的关系：这是同一款软件的第三条产线，不是网页套壳。
+// 界面用 Compose 直接画、数据存 SQLite（Room 不用，手写 DAO 更省编译时间）、
+// 图片用系统解码器，全程不加载任何 WebView —— 内核是安卓系统的 Java 虚拟机，
+// 老机器上不会再因为 Chromium 版本太旧而白屏。
+plugins {
+    id 'com.android.application' version '8.7.2' apply false
+    id 'org.jetbrains.kotlin.android' version '1.9.24' apply false
+}

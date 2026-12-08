@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 本机路径与签名材料，不进仓库
+local.properties
+*.jks
+*.keystore
+keystore.properties
+
+# 构建日志与临时笔记（这些是排查时的产物，不是源码）
+*.log
+_notes_*.md
+b1.log
+b2.log
+b3.log
+
+# IDE
+.idea/
+*.iml
+.DS_Store
