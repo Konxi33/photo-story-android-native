@@ -1,9 +1,9 @@
-# 照片故事 · 安卓原生版
+﻿# 照片故事 · 安卓原生版
 
 把一组照片写成一册能直接打印的图文册。这是 **Kotlin + Jetpack Compose 原生实现**，不依赖 WebView —— 系统 WebView 坏掉的老机器也能正常打开。
 
 - 应用 ID：`com.konxi.photostory.native`
-- 版本：0.2.0.0（versionCode 5）
+- 版本：0.2.0.0.m（versionCode 5）
 - 最低系统：Android 8.0（API 26），targetSdk 35
 - 权限只要 READ_MEDIA_IMAGES / READ_EXTERNAL_STORAGE（安卓 13 以下），没有网络权限也能用
 
@@ -47,4 +47,4 @@ echo sdk.dir=/path/to/Android/Sdk > local.properties
 
 ## 版本
 
-当前 0.2.0.0。
+当前 0.2.0.0.m。

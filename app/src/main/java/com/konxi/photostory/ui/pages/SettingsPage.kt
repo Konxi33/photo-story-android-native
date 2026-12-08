@@ -1,4 +1,4 @@
-package com.konxi.photostory.ui.pages
+﻿package com.konxi.photostory.ui.pages
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -272,7 +272,7 @@ private fun FontStepChip(label: String, selected: Boolean, onClick: () -> Unit) 
     }
 }
 
-const val VERSION = "0.2.0.0"
+const val VERSION = "0.2.0.0.m"
 
 /** 字节数转人话：按 1024 进，最多一位小数 */
 fun formatBytes(bytes: Long): String {
